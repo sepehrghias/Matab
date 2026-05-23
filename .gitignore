@@ -1,0 +1,38 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# JavaScript
+frontend-app/node_modules/
+frontend-app/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Local project files
+clinic/db.sqlite3
+features.md
+todolist.md
+user-story-front.md
+matab.pdf
